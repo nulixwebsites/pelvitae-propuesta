@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelvitae | Fisioterapia de Suelo Pélvico en Guadalajara</title>
+<meta name="description" content="Centro polivalente especializado en suelo pélvico en Guadalajara: pelvi-fisioterapia, psicología perinatal, hipopilates y pilates perinatal. 5 estrellas con 85 reseñas. Pide tu cita.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pelvitae, centro de suelo pélvico en Guadalajara">
+<meta property="og:description" content="Fisioterapia, psicología y clases especializadas en salud pélvica. Trato cercano, equipo especializado, 5 estrellas en Google.">
+<meta property="og:image" content="https://nulixwebsites.github.io/pelvitae/assets/gallery-22__WhatsApp-Image-2024-07-18-at-18.36.54-1-1030x774.jpeg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0E5F76;
+    --teal-2:#0A4A5D;
+    --teal-3:#073848;
+    --rose:#DE93A6;
+    --rose-2:#C4667E;
+    --cream:#FBF7F3;
+    --paper:#ffffff;
+    --ink:#182A30;
+    --muted:#5B6E75;
+    --line:#E6DED4;
+    --sand:#F3ECE4;
+    --display:'Fraunces',Georgia,serif;
+    --sans:'Inter',-apple-system,'Segoe UI',sans-serif;
+    --sh:0 16px 38px rgba(24,42,48,.11);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.16;margin:0;letter-spacing:-.005em}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+  :focus-visible{outline:2.5px solid var(--rose-2);outline-offset:3px;border-radius:4px}
+
+  /* topbar */
+  .topbar{background:var(--teal-3);color:rgba(255,255,255,.8);font-size:13px}
+  .topbar .wrap{display:flex;align-items:center;gap:16px;padding-block:9px;flex-wrap:wrap;justify-content:center}
+  .topbar a{text-decoration:none;color:#fff}
+  .topbar .nrs{margin-left:auto;letter-spacing:.08em;color:rgba(255,255,255,.6)}
+  .topbar .soc{display:flex;gap:12px}
+  .topbar .soc svg{width:16px;height:16px;display:block}
+
+  /* header */
+  header{position:sticky;top:0;z-index:80;background:rgba(251,247,243,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:18px;padding-block:12px}
+  .bar .logo{height:40px;width:auto}
+  nav{margin-left:auto;display:none;gap:28px;font-size:15px;font-weight:500}
+  nav a{text-decoration:none;color:var(--teal-2);padding-block:4px;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--rose-2);border-bottom-color:var(--rose)}
+  header .header-cta{display:none}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15.5px;font-weight:600;padding:14px 26px;border-radius:12px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:var(--sans);transition:transform .15s ease,background .15s ease,box-shadow .15s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-solid{background:var(--teal);color:#fff;box-shadow:0 10px 24px rgba(14,95,118,.26)}
+  .btn-solid:hover{background:var(--teal-2)}
+  .btn-line{border-color:var(--teal);color:var(--teal)}
+  .btn-line:hover{background:rgba(14,95,118,.07)}
+  .btn-rose{background:var(--rose-2);color:#fff;box-shadow:0 10px 24px rgba(196,102,126,.28)}
+  .btn-rose:hover{background:#AE5670}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.15)}
+  .btn svg{width:19px;height:19px;flex:none}
+
+  /* hero */
+  .hero{background:var(--paper);border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;gap:0}
+  /* Full-bleed split hero: the photo runs to the viewport edge while the copy
+     stays aligned to the same gutter as every other section. */
+  .hero-copy{padding:52px 22px 44px}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--rose-2);margin:0 0 16px}
+  .eyebrow:before{content:"";width:24px;height:1.5px;background:var(--rose);display:block}
+  .hero h1{font-size:clamp(33px,6.4vw,54px);color:var(--teal-2);text-wrap:balance}
+  .hero p.lead{margin:20px 0 0;font-size:18px;color:var(--muted);max-width:44ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .trust{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+  .trust div{display:flex;flex-direction:column}
+  .trust b{font-family:var(--display);font-size:26px;color:var(--teal-2);line-height:1.1}
+  .trust span{font-size:13px;color:var(--muted)}
+  .trust .s{color:#E0A33C;font-size:14px;letter-spacing:.08em}
+  .hero-photo{position:relative;min-height:280px}
+  .hero-photo img{width:100%;height:100%;min-height:280px;object-fit:cover}
+
+  /* sections */
+  section{padding:70px 0}
+  .head{max-width:58ch;margin-bottom:38px}
+  h2{font-size:clamp(27px,5vw,40px);color:var(--teal-2)}
+  .head p{margin:14px 0 0;color:var(--muted);font-size:17.5px}
+
+  /* servicios con foto real */
+  .servicios{display:grid;gap:18px}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .16s ease,box-shadow .16s ease}
+  .svc:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+  .svc>img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .svc .body{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .svc .top{display:flex;align-items:center;gap:11px}
+  .svc .top img{width:34px;height:34px;object-fit:contain;flex:none}
+  .svc h3{font-size:19px;color:var(--teal-2)}
+  .svc p{margin:0;font-size:15px;color:var(--muted)}
+
+  /* stats */
+  .stats{background:var(--teal-2);color:#fff}
+  .stats-grid{display:grid;gap:24px;padding:46px 0}
+  .stat b{display:block;font-family:var(--display);font-size:clamp(32px,6vw,44px);color:#F5C9D4;line-height:1}
+  .stat span{display:block;font-size:14px;color:rgba(255,255,255,.8);margin-top:8px;line-height:1.55}
+  .stats .foot{padding:0 0 40px;margin:0;font-size:13px;color:rgba(255,255,255,.55)}
+
+  /* sesion */
+  .sesion{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sesion-grid{display:grid;gap:34px;align-items:center}
+  .sesion-grid>img{width:100%;height:clamp(260px,46vw,400px);object-fit:cover;border-radius:20px;box-shadow:var(--sh)}
+  .sesion p{color:var(--muted)}
+  .tecnicas{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+  .tecnicas li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+  .tecnicas svg{width:20px;height:20px;flex:none;color:var(--rose-2);margin-top:3px}
+  .tecnicas b{color:var(--ink)}
+
+  /* galeria centro */
+  .centro{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+  .centro figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#000;box-shadow:var(--sh)}
+  .centro img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+  .centro figure:hover img{transform:scale(1.05)}
+  .centro figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;color:#fff;font-size:13.5px;font-weight:600;background:linear-gradient(180deg,transparent,rgba(7,56,72,.85))}
+
+  /* tarifas */
+  .tarifas{display:grid;gap:16px}
+  .tar{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 24px;text-align:center}
+  .tar h3{font-size:19px;color:var(--teal-2);margin-bottom:8px}
+  .tar p{margin:0;font-size:14.5px;color:var(--muted)}
+  .tar-note{margin:22px 0 0;text-align:center;font-size:14.5px;color:var(--muted)}
+
+  /* equipo */
+  .equipo-grid{display:grid;gap:34px}
+  /* Portrait source (4:5). Below desktop the grid is one column, so a fixed
+     height turns the frame landscape and a top-anchored cover slices the head
+     off. Keep the photo's own ratio there and only crop on the desktop column. */
+  .equipo-grid>img{width:100%;max-width:340px;margin-inline:auto;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:20px;box-shadow:var(--sh)}
+  @media(min-width:980px){
+    .equipo-grid>img{max-width:none;margin-inline:0;aspect-ratio:auto;height:clamp(340px,56vw,540px);object-position:center top}
+  }
+  /* anchor to the top: the source is already cropped tight to the group, so any
+     vertical overflow must come off the bottom or it clips the tallest head. */
+  .team-banner{width:100%;height:clamp(260px,40vw,520px);object-fit:cover;object-position:center top;border-radius:20px;box-shadow:var(--sh)}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--rose-2);border:1.5px solid var(--rose);padding:6px 14px;border-radius:999px;margin-bottom:14px}
+  .role{margin:4px 0 18px;font-size:15px;color:var(--rose-2);font-weight:600}
+
+  /* team grid */
+  .team{display:grid;gap:18px;grid-template-columns:repeat(2,1fr);margin-top:44px}
+  .member{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--sh)}
+  .member img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+  .member .body{padding:16px 16px 20px}
+  .member b{display:block;font-family:var(--display);font-weight:600;font-size:16.5px;color:var(--teal-2);line-height:1.25}
+  .member span{display:block;font-size:13px;color:var(--muted);margin-top:5px;line-height:1.5}
+
+  /* carrusel reseñas */
+  .car{position:relative;margin-top:24px}
+  .car-view{overflow:hidden}
+  .car-track{display:flex;transition:transform .45s cubic-bezier(.4,0,.2,1)}
+  .car-slide{flex:0 0 100%;padding:2px}
+  .quote{font-size:17.5px;line-height:1.62;color:var(--ink);margin:0}
+  .quote:before{content:"\201C";font-family:var(--display);color:var(--rose);font-size:38px;line-height:0;position:relative;top:13px;margin-right:6px}
+  .who{margin:16px 0 0;font-size:13.5px;color:var(--muted);font-weight:600}
+  .car-ctrl{display:flex;align-items:center;gap:10px;margin-top:22px}
+  .car-btn{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--teal-2);display:grid;place-items:center;cursor:pointer;transition:border-color .15s ease,color .15s ease}
+  .car-btn:hover{border-color:var(--teal);color:var(--teal)}
+  .car-btn svg{width:17px;height:17px}
+  .car-dots{display:flex;gap:7px;margin-left:6px}
+  .car-dots button{width:8px;height:8px;border-radius:50%;border:0;background:var(--line);cursor:pointer;padding:0}
+  .car-dots button[aria-current="true"]{background:var(--rose-2);width:22px;border-radius:99px}
+  .cv{margin-top:24px}
+  .cv h4{margin:0 0 12px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:700}
+  .cv ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:12px}
+  .cv li{display:grid;grid-template-columns:1fr;gap:2px;font-size:14.5px;color:var(--muted);align-items:baseline}
+  @media(min-width:520px){.cv li{grid-template-columns:88px 1fr;gap:14px}}
+  .cv li b{color:var(--teal-2);font-size:12.5px;font-weight:700;letter-spacing:.03em}
+
+  /* porque */
+  .porque{background:var(--teal-2);color:#fff}
+  .porque h2{color:#fff}
+  .porque .head p{color:rgba(255,255,255,.75)}
+  .why-grid{display:grid;gap:20px}
+  .why{display:flex;gap:15px;align-items:flex-start}
+  .why .n{flex:none;width:38px;height:38px;border-radius:50%;background:rgba(245,201,212,.16);color:#F5C9D4;display:grid;place-items:center;font-family:var(--display);font-size:15px;font-weight:600;border:1px solid rgba(245,201,212,.34)}
+  .why h3{font-size:17px;color:#fff;margin-bottom:4px}
+  .why p{margin:0;font-size:14.5px;color:rgba(255,255,255,.75)}
+
+  /* blog */
+  .temas{display:flex;flex-wrap:wrap;gap:10px}
+  .temas span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:14.5px;color:var(--teal-2);font-weight:500}
+
+  /* reseñas */
+  .rev{display:grid;gap:24px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:38px 28px;box-shadow:var(--sh)}
+  .rev .big{font-family:var(--display);font-size:66px;line-height:1;color:var(--teal-2)}
+  .rev .s{color:#E0A33C;font-size:21px;letter-spacing:.12em}
+  .rev p{margin:8px 0 0;color:var(--muted);max-width:44ch}
+
+  /* contacto */
+  .book{display:grid;gap:34px}
+  .form{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px 24px;box-shadow:var(--sh)}
+  .form h3{font-size:22px;color:var(--teal-2);margin-bottom:6px}
+  .form>p{margin:0 0 20px;font-size:14.5px;color:var(--muted)}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--teal-2);margin-bottom:6px}
+  .field input,.field select,.field textarea{width:100%;min-width:0;max-width:100%;font-family:var(--sans);font-size:16px;color:var(--ink);background:var(--cream);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;transition:border-color .15s ease}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);outline:none}
+  .field textarea{resize:vertical;min-height:92px}
+  .form .btn{width:100%;margin-top:6px}
+  .form .note{margin:12px 0 0;font-size:12.5px;color:var(--muted);text-align:center}
+
+  .datos dl{margin:0}
+  .datos dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-2);font-weight:700;margin-bottom:5px}
+  .datos dd{margin:0 0 20px;font-size:16.5px}
+  .datos dd a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--line)}
+  .datos dd a:hover{border-bottom-color:var(--rose-2)}
+  .map-embed{border-radius:18px;overflow:hidden;border:1px solid var(--line);height:260px;box-shadow:var(--sh)}
+  .map-embed iframe{width:100%;height:100%;border:0}
+  .socials{display:flex;gap:10px}
+  .socials a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--sand);color:var(--teal-2);transition:background .15s ease,color .15s ease}
+  .socials a:hover{background:var(--teal);color:#fff}
+  .socials svg{width:19px;height:19px}
+
+  footer{background:var(--teal-3);color:rgba(255,255,255,.72);padding:58px 0 28px}
+  .foot-grid{display:grid;gap:34px}
+  .foot-brand .logo{height:46px;margin-bottom:18px;filter:brightness(0) invert(1)}
+  .foot-brand p{margin:0;font-size:14.5px;color:rgba(255,255,255,.7);max-width:34ch;line-height:1.8}
+  .foot-brand .socials{margin-top:20px}
+  footer .socials a{background:rgba(255,255,255,.12);color:#fff}
+  footer .socials a:hover{background:var(--rose-2)}
+  .foot-col h4{margin:0 0 15px;font-family:var(--display);font-weight:600;font-size:14px;color:#F5C9D4}
+  .foot-col ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+  .foot-col a{font-size:14.5px;color:rgba(255,255,255,.72);text-decoration:none}
+  .foot-col a:hover{color:#fff}
+  .foot-col address{font-style:normal;font-size:14.5px;color:rgba(255,255,255,.72);line-height:1.85}
+  .foot-col address a{color:#fff;text-decoration:none}
+  .nrs-badge{display:inline-block;margin-top:16px;font-size:12px;letter-spacing:.1em;color:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px}
+  .foot-bottom{margin-top:46px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .foot-bottom p{margin:0;font-size:12px;color:rgba(255,255,255,.42)}
+
+  /* ---------- mobile ergonomics ----------
+     Tap targets and legibility only. Everything here is inside a max-width
+     query or adds padding/hit-area, so the desktop layout is untouched. */
+  .car-dots button{position:relative}
+  .car-dots button:after{content:"";position:absolute;inset:-16px -7px;}
+  .foot-col a,.foot-col address a{display:inline-block;padding-block:9px}
+  .foot-col ul{gap:2px}
+  .datos dd > a{display:inline-block;padding-block:9px}
+  .rev-link{display:inline-block;padding-block:9px}
+  .tar-note a{display:inline-block;padding-block:8px}
+  .topbar a{display:inline-flex;align-items:center;min-height:40px}
+  .topbar .soc a{padding:6px}
+  .topbar .soc svg{width:18px;height:18px}
+  @media(max-width:979px){
+    .eyebrow{font-size:12px}
+    .foot-bottom p{font-size:13px}
+    .form .note{font-size:13px}
+    .credit{font-size:13px}
+    .stats .foot{font-size:13.5px}
+  }
+
+
+
+  /* ---------- mobile nav + WhatsApp FAB ---------- */
+  .bar-actions{margin-left:auto;display:flex;align-items:center;gap:9px}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;
+    border:1.5px solid var(--line);background:transparent;border-radius:11px;cursor:pointer;color:var(--teal-2);padding:0}
+  .menu-btn svg{width:21px;height:21px}
+  .menu-panel{display:block;border-top:1px solid var(--line);background:var(--cream);padding:8px 22px 18px;
+    max-height:calc(100vh - 70px);overflow-y:auto}
+  .menu-panel[hidden]{display:none}
+  .menu-panel a{display:block;padding:14px 2px;font-size:16.5px;font-weight:600;color:var(--teal-2);
+    text-decoration:none;border-bottom:1px solid var(--line)}
+  .menu-panel a:last-child{border-bottom:0}
+  .menu-panel a:active{color:var(--rose-2)}
+  .wa-fab{position:fixed;right:16px;bottom:16px;z-index:95;width:56px;height:56px;border-radius:50%;
+    display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+  .wa-fab svg{width:29px;height:29px}
+  @media(min-width:980px){
+    .menu-btn,.menu-panel,.wa-fab{display:none}
+  }
+  @media(max-width:979px){
+    header .header-cta{display:inline-flex;padding:11px 15px;font-size:13px}
+  }
+
+  @media(min-width:620px){
+    .servicios{grid-template-columns:repeat(2,1fr)}
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .centro{grid-template-columns:repeat(2,1fr);gap:16px}
+    .tarifas{grid-template-columns:repeat(3,1fr)}
+    .why-grid{grid-template-columns:repeat(2,1fr)}
+    .rev{grid-template-columns:auto 1fr;padding:42px 40px}
+  }
+  @media(min-width:980px){
+    nav{display:flex}
+    header .header-cta{display:inline-flex}
+    section{padding:100px 0}
+    .hero-grid{grid-template-columns:1.02fr .98fr;align-items:stretch}
+    .hero-copy{padding:76px 56px 76px max(22px,calc((100vw - 1180px) / 2 + 22px));display:flex;flex-direction:column;justify-content:center}
+    .servicios{grid-template-columns:repeat(3,1fr)}
+    .stats-grid{grid-template-columns:repeat(4,1fr)}
+    .sesion-grid{grid-template-columns:.92fr 1.08fr;gap:58px}
+    .equipo-grid{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+    .team{grid-template-columns:repeat(6,1fr);gap:16px}
+    .book{grid-template-columns:1fr 1fr;gap:56px}
+    .foot-grid{grid-template-columns:1.5fr .9fr .8fr 1fr;gap:40px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a href="tel:+34619981470">619 98 14 70</a>
+    <a href="mailto:info@pelvitae.es">info@pelvitae.es</a>
+    <div class="soc">
+      <a href="https://www.facebook.com/Pelvitae/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/pelvitae/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCysARbCclbAlJKQ6z-ncxDg" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3-.4-4.4c-.2-.8-.9-1.4-1.7-1.6C18.4 5.6 12 5.6 12 5.6s-6.4 0-7.9.4c-.8.2-1.5.8-1.7 1.6C2 9 2 12 2 12s0 3 .4 4.4c.2.8.9 1.4 1.7 1.6 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.8 1.7-1.6.4-1.4.4-4.4.4-4.4zM10 15V9l5.2 3z"/></svg></a>
+    </div>
+    <span class="nrs">NRS 1907188</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <img class="logo" src="assets/logo__logo-pelvitae-1.png" alt="Pelvitae">
+    <nav>
+      <a href="#servicios">Tratamientos</a>
+      <a href="#centro">El centro</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#tarifas">Tarifas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="bar-actions">
+
+      <a class="btn btn-solid header-cta" href="#contacto">Pide tu cita</a>
+
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPanel">
+
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+
+      </button>
+
+    </div>
+  </div>
+  <nav class="menu-panel" id="menuPanel" hidden>
+
+      <a href="#servicios">Tratamientos</a>
+
+      <a href="#servicios">Clases</a>
+
+      <a href="#centro">El centro</a>
+
+      <a href="#equipo">Equipo</a>
+
+      <a href="#tarifas">Tarifas</a>
+
+      <a href="#blog">Blog</a>
+
+      <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div style="width:100%">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Centro polivalente de suelo pélvico</p>
+          <h1>Tu bienestar es lo importante</h1>
+          <p class="lead">Fisioterapia, psicología y clases especializadas en salud pélvica femenina y masculina, en todas las etapas de la vida. En Guadalajara, con trato cercano y tratamiento personalizado.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#contacto">Pide tu cita</a>
+            <a class="btn btn-line" href="#servicios">Ver tratamientos</a>
+          </div>
+          <div class="trust">
+            <div><b>5,0</b><span class="s">★★★★★</span><span>85 reseñas en Google</span></div>
+            <div><b>+10</b><span>años de experiencia</span></div>
+            <div><b>NRS</b><span>1907188</span><span>Registro sanitario</span></div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/gallery-22__WhatsApp-Image-2024-07-18-at-18.36.54-1-1030x774.jpeg" alt="Recepción del centro Pelvitae en Guadalajara">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Tratamientos y clases</p>
+        <h2>Cinco formas de ayudarte, en un mismo centro</h2>
+        <p>Cada tratamiento se estudia desde el origen del problema, de forma holística: lo físico y lo psicológico, sin separarlos.</p>
+      </div>
+      <div class="servicios">
+
+        <article class="svc">
+          <img src="assets/gallery-25__WhatsApp-Image-2024-07-18-at-18.36.48-1-1030x773.jpeg" alt="Sala de fisioterapia de Pelvitae con camilla y ventanal" loading="lazy">
+          <div class="body">
+            <div class="top"><img src="assets/gallery-16__icono-suelo-pelvico.jpg" alt=""><h3>Pelvi-Fisioterapia</h3></div>
+            <p>Sesiones individuales de valoración y tratamiento en disfunciones pelviperineales femeninas y masculinas, y otras patologías relacionadas como lumbalgias o dolor crónico.</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <img src="assets/gallery-03__WhatsApp-Image-2021-12-14-at-11.04.08-AM-4-495x400.jpeg" alt="Consulta de psicología de Pelvitae" loading="lazy">
+          <div class="body">
+            <div class="top"><img src="assets/gallery-17__icono-psicologia.jpg" alt=""><h3>Psicología</h3></div>
+            <p>Sesiones dirigidas a la promoción de la salud emocional y psicológica, enfocadas a la salud mental perineal y perinatal.</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <img src="assets/gallery-12__WhatsApp-Image-2026-01-22-at-10.14.49-1-495x400.jpeg" alt="Sala de Hipopilates de Pelvitae con esterillas" loading="lazy">
+          <div class="body">
+            <div class="top"><img src="assets/gallery-18__icono-fisioterapia.jpg" alt=""><h3>Hipopilates</h3></div>
+            <p>Clases grupales que combinan ejercicios del método Pilates y gimnasia abdominal hipopresiva.</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <img src="assets/gallery-13__WhatsApp-Image-2026-01-22-at-10.14.48-495x400.jpeg" alt="Sala de clases con pelotas de pilates" loading="lazy">
+          <div class="body">
+            <div class="top"><img src="assets/gallery-19__icono-prenatal.jpg" alt=""><h3>Pilates Perinatal</h3></div>
+            <p>Clases grupales para embarazadas donde se combina pilates, estiramientos, Kegel y relajación para mejorar la salud de la futura mamá y su bebé.</p>
+          </div>
+        </article>
+
+        <article class="svc">
+          <img src="assets/gallery-15__WhatsApp-Image-2026-01-22-at-10.14.35-1-495x400.jpeg" alt="Sala amplia para talleres y terapias grupales" loading="lazy">
+          <div class="body">
+            <div class="top"><img src="assets/gallery-20__icono-talleres.jpg" alt=""><h3>Talleres y terapias grupales</h3></div>
+            <p>Sesiones grupales de formación y práctica para aumentar el conocimiento sobre el suelo pélvico, la maternidad, la lactancia y la salud mental.</p>
+          </div>
+        </article>
+
+        <article class="svc" style="background:var(--teal-2);border-color:var(--teal-2);color:#fff;justify-content:center">
+          <div class="body" style="padding:30px 24px">
+            <h3 style="color:#fff">¿No sabes cuál te toca?</h3>
+            <p style="color:rgba(255,255,255,.8)">Cuéntanos qué te pasa y te orientamos sin compromiso. La primera valoración define el tratamiento, no al revés.</p>
+            <a class="btn btn-rose" style="margin-top:10px" href="#contacto">Escríbenos</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat"><b>40%</b><span>de las mujeres padecen incontinencia urinaria en algún momento de su vida</span></div>
+        <div class="stat"><b>16%</b><span>de los hombres desarrollará cáncer de próstata, y tras la operación puede sufrir incontinencia, disfunción eréctil o dolor</span></div>
+        <div class="stat"><b>20%</b><span>de las madres padecen algún trastorno de salud mental durante el embarazo o el primer año tras el parto</span></div>
+        <div class="stat"><b>30%</b><span>de las madres se plantean abandonar la lactancia por dolor intenso o mantenido</span></div>
+      </div>
+      <p class="foot">Todos nuestros servicios te ayudarán. Ninguna de estas situaciones tiene por qué aceptarse como normal.</p>
+    </div>
+  </div>
+
+  <!-- COMO ES UNA SESION -->
+  <section class="sesion">
+    <div class="wrap sesion-grid">
+      <img src="assets/gallery-24__WhatsApp-Image-2024-07-18-at-18.36.49-3-1030x773.jpeg" alt="Camilla y sala de tratamiento de Pelvitae" loading="lazy">
+      <div>
+        <p class="eyebrow">Cómo trabajamos</p>
+        <h2>Primero el origen, después la técnica</h2>
+        <p>Para recuperar, normalizar o mejorar tu salud es importante estudiar los orígenes y las causas. Por eso el objetivo y las técnicas se personalizan en cada caso, y no tenemos por qué utilizarlas todas.</p>
+        <p>En todas las sesiones analizamos el problema de manera holística: lo tratamos de forma especializada sin olvidarnos del resto de sistemas, físicos y psicológicos.</p>
+        <ul class="tecnicas">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Terapia miofascial</b>, para el tejido y la movilidad</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Punción seca</b>, sobre los puntos gatillo del dolor</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Hipopresivos</b>, para reprogramar la faja abdominal</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EL CENTRO -->
+  <section id="centro">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">El centro</p>
+        <h2>Un espacio íntimo, y pensado para esto</h2>
+        <p>Salas separadas por especialidad, luz natural y material propio. Fotos reales del centro en Calle Constitución, 2.</p>
+      </div>
+      <div class="centro">
+        <figure><img src="assets/gallery-02__WhatsApp-Image-2024-07-18-at-18.36.54-1-495x400.jpeg" alt="Recepción de Pelvitae" loading="lazy"><figcaption>Recepción</figcaption></figure>
+        <figure><img src="assets/gallery-08__WhatsApp-Image-2024-07-18-at-18.36.48-1-495x400.jpeg" alt="Sala de fisioterapia con camilla y ventanal" loading="lazy"><figcaption>Sala de Fisioterapia</figcaption></figure>
+        <figure><img src="assets/gallery-10__WhatsApp-Image-2024-07-18-at-18.36.49-5-495x400.jpeg" alt="Sala de suelo pélvico con equipamiento" loading="lazy"><figcaption>Sala de Suelo Pélvico</figcaption></figure>
+        <figure><img src="assets/gallery-03__WhatsApp-Image-2021-12-14-at-11.04.08-AM-4-495x400.jpeg" alt="Consulta de psicología" loading="lazy"><figcaption>Consulta de Psicología</figcaption></figure>
+        <figure><img src="assets/gallery-14__WhatsApp-Image-2026-01-22-at-10.14.36-1-495x400.jpeg" alt="Sala de clases grupales con esterillas" loading="lazy"><figcaption>Sala de clases</figcaption></figure>
+        <figure><img src="assets/gallery-11__WhatsApp-Image-2024-07-18-at-18.36.49-3-495x400.jpeg" alt="Camilla de tratamiento" loading="lazy"><figcaption>Sala de tratamiento</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARIFAS -->
+  <section id="tarifas" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Tarifas</p>
+        <h2>Precios claros, antes de reservar</h2>
+        <p>Te decimos el precio y la duración de cada sesión antes de que reserves. Sin sorpresas ni paquetes obligatorios.</p>
+      </div>
+      <div class="tarifas">
+        <div class="tar"><h3>Fisioterapia de Suelo Pélvico</h3><p>Valoración y tratamiento especializado en disfunciones pelviperineales.</p></div>
+        <div class="tar"><h3>Fisioterapia General</h3><p>Lumbalgias, dolor crónico y patologías relacionadas.</p></div>
+        <div class="tar"><h3>Psicología</h3><p>Salud emocional perineal y perinatal, sesión individual.</p></div>
+      </div>
+      <p class="tar-note">¿Quieres el precio exacto de tu caso? <a href="#contacto" style="color:var(--rose-2);font-weight:600">Pregúntanos por WhatsApp</a> y te lo decimos al momento.</p>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section id="equipo" style="padding-top:0">
+    <div class="wrap" style="margin-bottom:48px">
+      <div class="head">
+        <p class="eyebrow">Pelvi-equipo</p>
+        <h2>Un equipo, no una consulta</h2>
+        <p>Fisioterapeutas especializadas en uroginecología, psicología sanitaria y administración. Cada una en lo suyo, todas en el mismo centro.</p>
+      </div>
+      <img class="team-banner" src="assets/team-group.jpg" alt="El equipo de Pelvitae en el centro de Guadalajara" loading="lazy">
+    </div>
+    <div class="wrap equipo-grid">
+      <img src="assets/team-01__sara.jpg" alt="Sara Bejarano López, fisioterapeuta y experta en suelo pélvico" loading="lazy">
+      <div>
+        <h2>Sara Bejarano López</h2>
+        <p class="role">Fisioterapeuta y experta en Suelo Pélvico</p>
+        <p style="color:var(--muted);margin:0">Desde 2010 en la fisioterapia, y especializada en salud de la mujer y suelo pélvico. Su forma de trabajar: tratar el suelo pélvico sin separarlo del resto, lo físico y lo psicológico a la vez.</p>
+
+        <div class="cv">
+          <h4>Formación</h4>
+          <ul>
+            <li><b>2020</b><span>Máster de Fisioterapia en los procesos de salud de la mujer. Universidad de Alcalá</span></li>
+            <li><b>2017</b><span>Curso básico de ecografía musculoesquelética. MV Clinic, Madrid</span></li>
+            <li><b>2015</b><span>Máster en Osteopatía (título propio). Universidad de Alcalá</span></li>
+            <li><b>2011</b><span>Especialización en Fisioterapia Conservadora e Invasiva del Síndrome de Dolor Miofascial y la Fibromialgia. Universidad de Alcalá</span></li>
+          </ul>
+          <h4>Experiencia</h4>
+          <ul>
+            <li><b>2013 · 2021</b><span>Fisioterapia Kinesia. Guadalajara</span></li>
+            <li><b>2012 · 2013</b><span>Residencia de mayores La Alameda. Azuqueca de Henares, Guadalajara</span></li>
+            <li><b>2010 · 2011</b><span>Residencia de mayores Virgen de la Luz. Almonacid de Zorita, Guadalajara</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="team">
+        <figure class="member" style="margin:0">
+          <img src="assets/team-01__sara.jpg" alt="Sara Bejarano López" loading="lazy">
+          <figcaption class="body"><b>Sara Bejarano</b><span>Fisioterapeuta, experta en Suelo Pélvico</span></figcaption>
+        </figure>
+        <figure class="member" style="margin:0">
+          <img src="assets/team-05__marta.jpg" alt="Marta Gutiérrez de Lucas" loading="lazy">
+          <figcaption class="body"><b>Marta Gutiérrez</b><span>Directora. Fisioterapeuta, experta en Suelo Pélvico</span></figcaption>
+        </figure>
+        <figure class="member" style="margin:0">
+          <img src="assets/team-02__mayte.jpg" alt="Mayte Malo Moratilla" loading="lazy">
+          <figcaption class="body"><b>Mayte Malo</b><span>Fisioterapia Uroginecológica y Fisiosexología</span></figcaption>
+        </figure>
+        <figure class="member" style="margin:0">
+          <img src="assets/team-03__marina.jpg" alt="Marina Navarro Sousa" loading="lazy">
+          <figcaption class="body"><b>Marina Navarro</b><span>Fisioterapia Uroginecológica</span></figcaption>
+        </figure>
+        <figure class="member" style="margin:0">
+          <img src="assets/team-04__maria.jpg" alt="María Gutiérrez de Lucas" loading="lazy">
+          <figcaption class="body"><b>María Gutiérrez</b><span>Psicóloga General Sanitaria</span></figcaption>
+        </figure>
+        <figure class="member" style="margin:0">
+          <img src="assets/team-06__javi.jpg" alt="Javier Vicente de la Llana" loading="lazy">
+          <figcaption class="body"><b>Javier Vicente</b><span>Administración</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUE ELEGIRNOS -->
+  <section class="porque">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="color:#F5C9D4">Por qué elegirnos</p>
+        <h2>Centro especializado, trato cercano</h2>
+        <p>Cinco cosas que nos importan de verdad, y que notarás desde la primera sesión.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why"><span class="n">1</span><div><h3>Cercanía</h3><p>Escucha atenta y trato personalizado, para atender de forma comprensiva y con empatía.</p></div></div>
+        <div class="why"><span class="n">2</span><div><h3>Excelencia</h3><p>Compromiso con la calidad, formación continua y actualización en los últimos avances científicos y técnicos.</p></div></div>
+        <div class="why"><span class="n">3</span><div><h3>Pasión</h3><p>Un espacio confortable e íntimo que invita a la confianza y a la buena comunicación. Es clave para que el tratamiento funcione.</p></div></div>
+        <div class="why"><span class="n">4</span><div><h3>Confianza</h3><p>Respeto del secreto profesional y honestidad sobre el tratamiento, los objetivos y los resultados.</p></div></div>
+        <div class="why"><span class="n">5</span><div><h3>Especialización</h3><p>Toda nuestra formación y actividad está enfocada a la salud perineal femenina y masculina, en cada etapa de la vida.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <section id="blog">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Contenido</p>
+        <h2>Resolvemos dudas, también fuera de consulta</h2>
+        <p>Algunos de los temas que tratamos en el blog del centro.</p>
+      </div>
+      <div class="temas">
+        <span>Hipopresivos</span><span>El porteo</span><span>Dolor en las relaciones sexuales</span>
+        <span>Menopausia</span><span>Fisioterapia oncológica</span><span>¿Qué puedo hacer en el postparto?</span>
+        <span>Prolapso de órganos pélvicos</span><span>Knack perineal</span><span>Cicatriz de la cesárea</span>
+        <span>Biofeedback</span><span>¿Qué es la diatermia?</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="rev" style="display:block">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px">
+          <div class="big">5,0</div>
+          <div>
+            <div class="s">★★★★★</div>
+            <p style="margin:2px 0 0">85 opiniones en Google</p>
+          </div>
+          <a class="rev-link" href="https://www.google.com/maps/place/Pelvitae/data=!4m7!3m6!1s0xd43abfe35bf5fb9:0x4fc4339afae1aa10!8m2!3d40.6281669!4d-3.1724805!16s%2Fg%2F11fqxv_6th!19sChIJuV-_Nf6rQw0REKrh-pozxE8" target="_blank" rel="noopener" style="margin-left:auto;font-size:14px;color:var(--rose-2);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)">Leerlas todas en Google</a>
+        </div>
+
+        <div class="car" data-carousel>
+          <div class="car-view">
+            <div class="car-track" data-track>
+              <div class="car-slide"><p class="quote">Fui con una diástasis abdominal severa provocada por el embarazo. Me recomendaron el bono de 10 sesiones de fisioterapia de suelo pélvico y ha sido maravilloso.</p><p class="who">Sonia Cortés · Google</p></div>
+              <div class="car-slide"><p class="quote">Me apunté a clases de suelo pélvico por el embarazo y muy bien. Yo voy con Marina y es una experta en darlas, me siento muy cómoda y a gusto. Lo recomiendo.</p><p class="who">A. E. · Google</p></div>
+              <div class="car-slide"><p class="quote">Muy buen trato y amabilidad por parte de todo el equipo. Las clases de pilates perinatal recomendables 100%.</p><p class="who">Sara D · Google</p></div>
+            </div>
+          </div>
+          <div class="car-ctrl">
+            <button class="car-btn" data-prev aria-label="Reseña anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 5-7 7 7 7"/></svg></button>
+            <button class="car-btn" data-next aria-label="Reseña siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 5 7 7-7 7"/></svg></button>
+            <div class="car-dots" data-dots></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Pide tu cita</p>
+        <h2>¿Necesitas un equipo profesional y de confianza?</h2>
+        <p>Escríbenos y te damos cita lo antes posible. Si prefieres, llámanos y lo vemos por teléfono.</p>
+      </div>
+      <div class="book">
+        <div class="form">
+          <h3>Pedir cita</h3>
+          <p>Rellena y se abre WhatsApp con el mensaje ya escrito.</p>
+          <form id="citaForm">
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="field">
+              <label for="servicio">¿Qué necesitas?</label>
+              <select id="servicio" name="servicio">
+                <option>Pelvi-Fisioterapia</option>
+                <option>Psicología</option>
+                <option>Hipopilates</option>
+                <option>Pilates Perinatal</option>
+                <option>Talleres y terapias grupales</option>
+                <option>No lo sé, necesito orientación</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensaje">Cuéntanos (opcional)</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Lo que te pasa, desde cuándo, y cuándo te vendría bien venir."></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.4"/></svg>
+              Pedir cita por WhatsApp
+            </button>
+            <p class="note">O llámanos al 619 98 14 70</p>
+          </form>
+        </div>
+
+        <div class="datos">
+          <dl>
+            <dt>Dónde estamos</dt>
+            <dd>Calle Constitución, 2, Torre 1, 1º D<br>19003 Guadalajara</dd>
+            <dt>Teléfono</dt>
+            <dd><a href="tel:+34619981470">619 98 14 70</a></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:info@pelvitae.es">info@pelvitae.es</a></dd>
+            <dt>Síguenos</dt>
+            <dd>
+              <div class="socials">
+                <a href="https://www.facebook.com/Pelvitae/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+                <a href="https://www.instagram.com/pelvitae/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+                <a href="https://www.youtube.com/channel/UCysARbCclbAlJKQ6z-ncxDg" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3-.4-4.4c-.2-.8-.9-1.4-1.7-1.6C18.4 5.6 12 5.6 12 5.6s-6.4 0-7.9.4c-.8.2-1.5.8-1.7 1.6C2 9 2 12 2 12s0 3 .4 4.4c.2.8.9 1.4 1.7 1.6 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.8 1.7-1.6.4-1.4.4-4.4.4-4.4zM10 15V9l5.2 3z"/></svg></a>
+                <a href="https://wa.me/34619981470" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.4"/></svg></a>
+              </div>
+            </dd>
+          </dl>
+          <div class="map-embed">
+            <iframe title="Mapa del centro Pelvitae en Guadalajara" loading="lazy" src="https://www.google.com/maps?q=Calle+Constituci%C3%B3n+2+19003+Guadalajara&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="logo" src="assets/logo__logo-pelvitae-1.png" alt="Pelvitae">
+        <p>Centro polivalente especializado en suelo pélvico en Guadalajara. Fisioterapia, psicología y clases, en todas las etapas de la vida.</p>
+        <div class="socials">
+      <a href="https://www.facebook.com/Pelvitae/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/pelvitae/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCysARbCclbAlJKQ6z-ncxDg" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3-.4-4.4c-.2-.8-.9-1.4-1.7-1.6C18.4 5.6 12 5.6 12 5.6s-6.4 0-7.9.4c-.8.2-1.5.8-1.7 1.6C2 9 2 12 2 12s0 3 .4 4.4c.2.8.9 1.4 1.7 1.6 1.5.4 7.9.4 7.9.4s6.4 0 7.9-.4c.8-.2 1.5-.8 1.7-1.6.4-1.4.4-4.4.4-4.4zM10 15V9l5.2 3z"/></svg></a>
+      <a href="https://wa.me/34619981470" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.4"/></svg></a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h4>Tratamientos</h4>
+        <ul>
+          <li><a href="#servicios">Pelvi-Fisioterapia</a></li>
+          <li><a href="#servicios">Psicología</a></li>
+          <li><a href="#servicios">Hipopilates</a></li>
+          <li><a href="#servicios">Pilates Perinatal</a></li>
+          <li><a href="#servicios">Talleres y terapias grupales</a></li>
+          <li><a href="#tarifas">Tarifas</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>El centro</h4>
+        <ul>
+          <li><a href="#equipo">Pelvi-equipo</a></li>
+          <li><a href="#centro">Las instalaciones</a></li>
+          <li><a href="#contacto">Pedir cita</a></li>
+          <li><a href="#contacto">Cómo llegar</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Contacto</h4>
+        <address>
+          Calle Constitución, 2<br>
+          Torre 1, 1º D<br>
+          19003 Guadalajara<br>
+          <a href="tel:+34619981470">619 98 14 70</a><br>
+          <a href="mailto:info@pelvitae.es">info@pelvitae.es</a>
+        </address>
+        <span class="nrs-badge">NRS 1907188</span>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <p>Pelvitae · Centro de suelo pélvico en Guadalajara</p>
+      <p>Borrador de web preparado por Nulix Websites</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/34619981470" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.4"/></svg></a>
+
+<script>
+  // Mock nav: the panel hints the finished site has real pages, and every item
+  // still scrolls somewhere real so nothing feels dead.
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var panel = document.getElementById('menuPanel');
+    function set(open) {
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    }
+    btn.addEventListener('click', function () { set(panel.hidden); });
+    panel.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+
+  // Testimonial carousel: swipe on touch, arrows + dots elsewhere.
+  document.querySelectorAll('[data-carousel]').forEach(function (root) {
+    var track = root.querySelector('[data-track]');
+    var slides = Array.prototype.slice.call(track.children);
+    var dotsWrap = root.querySelector('[data-dots]');
+    var i = 0;
+
+    slides.forEach(function (_, n) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Reseña ' + (n + 1));
+      b.addEventListener('click', function () { go(n); });
+      dotsWrap.appendChild(b);
+    });
+    var dots = Array.prototype.slice.call(dotsWrap.children);
+
+    function go(n) {
+      i = (n + slides.length) % slides.length;
+      track.style.transform = 'translateX(' + (-i * 100) + '%)';
+      dots.forEach(function (d, k) { d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+      slides.forEach(function (s, k) { s.setAttribute('aria-hidden', k === i ? 'false' : 'true'); });
+    }
+
+    root.querySelector('[data-prev]').addEventListener('click', function () { go(i - 1); });
+    root.querySelector('[data-next]').addEventListener('click', function () { go(i + 1); });
+
+    var x0 = null;
+    root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 45) go(dx < 0 ? i + 1 : i - 1);
+      x0 = null;
+    });
+
+    go(0);
+  });
+
+  document.getElementById('citaForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nombre = document.getElementById('nombre').value.trim();
+    var servicio = document.getElementById('servicio').value;
+    var mensaje = document.getElementById('mensaje').value.trim();
+
+    var t = 'Hola! Me gustaría pedir cita en Pelvitae.';
+    if (nombre) t += '\n\nNombre: ' + nombre;
+    if (servicio) t += '\nServicio: ' + servicio;
+    if (mensaje) t += '\n\n' + mensaje;
+
+    window.open('https://wa.me/34619981470?text=' + encodeURIComponent(t), '_blank');
+  });
+</script>
+
+</body>
+</html>
